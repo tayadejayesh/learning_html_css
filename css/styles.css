@@ -1,0 +1,64 @@
+/*format:
+selector(i.e. element, id, class) {
+property:value;
+}*/
+
+h3{/*h3 element as selector*/
+    color: yellow; /*text color*/
+    background-color: red;/*text background means block size color*/
+    font-size: 40px;/*letters size*/
+}
+h3{
+    color: pink;
+    background-color: green;
+    font-size: 40px;
+}
+p/*paragraph as selector*/{
+  color: burlywood;
+  background-color: aquamarine;
+  font-size: 30px;  
+}
+.heading1/*class is use as selector, class value is paste after dot*/{
+    color: red;
+    background-color: antiquewhite;
+    font-size: 30px;
+}
+.heading2{
+    color: blue;
+    /* background-color: blue; */
+}
+.heading_1{
+    background-color: brown;
+}
+.para1 {
+    color: blueviolet;
+}
+.para2 {
+    background-color: violet;
+}
+.para3 {
+    font-size: 45px;
+}
+#a1/*id value is use as selector, start with #*/ {
+    color: green;
+    background-color: aqua;
+    font-size: 35px;
+}
+#a2 {
+    color: blue;
+    background-color: violet;
+    font-size: 35px;
+}
+#a3 {
+    color: green;
+    background-color: aquamarine;
+    font-size: 35px;
+}
+#hello {
+    color: purple;
+}
+.hii {
+    color: orange;
+    background-color: black;
+    font-size: 32px;
+}
