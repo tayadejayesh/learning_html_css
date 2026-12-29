@@ -1,0 +1,49 @@
+/*class selector example*/
+.heading1/*class is use as selector, class value is paste after dot*/{
+    color: red;
+    background-color: antiquewhite;
+    font-size: 30px;
+}
+.heading2{
+    color: blue;
+    /* background-color: blue; */
+}
+.heading_1{
+    background-color: brown;
+}
+.para1 {
+    color: blueviolet;
+}
+.para2 {
+    background-color: violet;
+}
+.para3 {
+    font-size: 45px;
+}
+
+/*id selector example*/
+#a1/*id value is use as selector, start with #*/ {
+    color: green;
+    background-color: aqua;
+    font-size: 35px;
+}
+#a2 {
+    color: blue;
+    background-color: violet;
+    font-size: 35px;
+}
+#a3 {
+    color: green;
+    background-color: aquamarine;
+    font-size: 35px;
+}
+
+/*in id and class which has priority*/
+#hello {
+    color: purple;
+}
+.hii {
+    color: orange;
+    background-color: black;
+    font-size: 32px;
+}
