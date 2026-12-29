@@ -1,0 +1,15 @@
+/*format:
+selector(i.e. element, id, class) {
+property:value;
+}*/
+/*element selector example*/
+h3{/*h3 element as selector*/
+    color: yellow; /*text color*/
+    background-color: red;/*text background means block size color*/
+    font-size: 40px;/*letters size*/
+}
+h3{
+    color: pink;
+    background-color: green;
+    font-size: 40px;
+}
