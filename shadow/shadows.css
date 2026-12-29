@@ -1,0 +1,37 @@
+/*how to add shadow for text using text-shadow property*/
+.t_shadow1 {
+    color: blueviolet;
+    text-shadow: 6px 8px 7px black;
+    font-size: 80px;
+}
+.t_shadow2 {
+    color: red;
+    text-shadow: 7px 8px 7px palevioletred;
+    font-size: 50px;
+}
+.t_shadow3 {
+    color: aqua;
+    text-shadow: 5px 6px 6px blue;
+    font-size: 65px;
+}
+
+/*how to add box shadow on images form webp, jpg*/ 
+.b_shadow {
+   width: 300px;
+   color: red;
+   box-shadow: 8px 9px 10px ;
+}
+.b_shadow2 {
+   width: 300px;
+   box-shadow: 8px 9px 10px ; 
+}
+
+/*how to add drop-shadow on images of png format*/
+.d_shadow {
+   width: 300px;
+   filter: drop-shadow(6px 7px 8px black);
+}
+.d_shadow2 {
+   width: 300px;
+   filter: drop-shadow(6px 7px 8px red);
+}  
