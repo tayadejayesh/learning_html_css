@@ -1,0 +1,29 @@
+/*solid, dotted, dashed, double, inset, outset, groove, ridge*/
+.b_prop1 {
+    width: 300px;
+    border:6px solid black;/*16px border thickness, solid border style, black border color*/
+}
+.b_prop2 {
+    width: 300px;
+    border:6px dotted red;
+}
+.b_prop3 {
+    width: 300px;
+    border:6px dashed aqua;
+}
+.b_prop4{
+    width: 300px;
+    border: 5px solid red ;
+    /* border-radius: 200px;
+    border-top-left-radius: 80px;
+    border-top-right-radius: 40px;
+    border-bottom-right-radius: 80px;
+    border-bottom-left-radius: 40px; */
+    border-radius:40px 50px 40px 0;
+}
+.b_prop5 {
+    border: 6px solid ;
+    border-top-color: black !important;
+    border-color: green yellow red blueviolet;
+    box-shadow: 5px 6px 7px greenyellow;
+}
