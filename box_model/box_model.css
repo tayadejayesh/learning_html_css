@@ -1,0 +1,14 @@
+.box_model {
+border: 6px solid red;/*border:thickness 6px. solid , boder color is red*/
+/* padding: 30px; padding means dist in content and border
+margin: 100px margin means page border or other content border to content dist
+padding-top: 30px;
+padding-bottom: 20px;
+padding-right: 40px;
+padding-left: 20px;*/
+padding: 60px 40px 20px 30px;
+margin: 12px 25px ;
+}
+.border1 {
+border: 6px solid red;
+}
