@@ -1,0 +1,32 @@
+.box {
+    width: 200px;
+    height: 200px;
+    color: white;
+    background-color: blue;
+    border: 6px solid red;
+    padding: 20px;
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+.box1 {
+position: static;
+}
+.box2 {
+position: relative;
+left: 300px;/*here 300px start from left to right side*/
+top: 30px;/*30px start from top to bottom*/
+}
+.box3 {
+position: absolute;
+left: 400px;
+top: 30px;
+}
+.box4 {
+position: sticky;
+top: 0;
+}
+.box5 {
+position: fixed;
+right: 10px;/*10px start from right to left*/
+bottom: 0;
+}
