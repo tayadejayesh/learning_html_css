@@ -1,0 +1,22 @@
+.flex-items {
+    list-style: none;
+    width: 200px;
+    height: 200px;
+    padding: 20px;
+    border: 4px solid red;
+    border-radius: 20px;
+    color: darkblue;
+    background-color: cyan;
+    margin: 10px;
+    font-size: 30px;
+
+    display: flex;/*controls how things sit inside it (CSS).*/
+    justify-content: center;/*single axis for horizontal centering*/
+    align-items: center;/*single axis for vertical centering*/
+}
+.flex-container {
+    display: flex;
+    flex-wrap: wrap;/*lets items flow to new lines*/
+    flex-direction: row;/*let you adjust visual flow in rows, rows-reversed, column, column-reversed*/
+    justify-content: space-between;/*space-around, space-evenly, space-between*/
+}
